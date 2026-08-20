@@ -1,0 +1,7 @@
+echo "# Subaru-kun_sub" >> README.md 
+git init 
+git add README.md 
+git commit -m "first commit" 
+git branch -M main 
+git remote add origin https://github.com/fgpa0735-design/Subaru-kun_sub.git
+ git push -u origin main
